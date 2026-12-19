@@ -1,44 +1,59 @@
-# cybersecurity-beginner-projects
-Beginner cybersecurity projects using Python: security log analysis, network scanning, and phishing email investigation.
-# Cybersecurity Beginner Projects
 
-Welcome to my cybersecurity learning portfolio.
+# Hi, I'm Maheswari Boddu 👋
 
-I am developing my practical cybersecurity skills through beginner-friendly Python projects, focusing on security monitoring, network security and phishing investigation.
+### Aspiring Cybersecurity Analyst | Python | Network Security | Security Fundamentals
 
-## Projects
+I'm transitioning into cybersecurity with a background in Software Engineering and International Business Management.
 
-### 1. Python Security Log Analyzer
-- Analyses simulated Linux authentication logs.
-- Identifies repeated failed login attempts.
-- Flags potentially suspicious IP addresses.
+I enjoy understanding how systems work, identifying security risks, and learning how to protect networks and digital environments.
 
-### 2. Network Security Scanner
-- Uses Python sockets to check selected TCP ports.
-- Identifies open and closed/filtered ports.
-- Generates a basic network scan report.
+Currently, I'm building my cybersecurity knowledge through hands-on projects and practical exercises.
 
-### 3. Phishing Email Investigation
-- Analyses fictional email samples.
-- Detects suspicious keywords and phrases.
-- Extracts URLs from email content.
-- Assigns basic risk levels.
-- Generates an investigation report.
+## 🔐 My Cybersecurity Journey
 
-## Technologies
-- Python 3
-- Visual Studio Code
-- macOS
-- Git and GitHub
+- 🌱 Learning Python for cybersecurity
+- 🌐 Exploring network security and port scanning
+- 📧 Practising phishing email investigation
+- 🛡️ Developing foundational security analysis skills
+- 🎯 Working towards an entry-level Cybersecurity / SOC Analyst role
 
-## Learning Goals
-- Security Operations Centre (SOC) fundamentals
-- Security log analysis
-- Network security
-- Phishing detection
-- Incident investigation
+## 🧰 Technical Skills
 
-*These are educational projects using simulated data. They are not production-grade security tools.*
+- **Programming:** Python (Beginner)
+- **Cybersecurity:** Network Security, Port Scanning, Phishing Awareness
+- **Tools:** VS Code, Git, GitHub
+- **Operating Systems:** macOS
+- **Other:** Canva, ChatGPT and AI tools
 
-## Author
-Maheswari Boddu
+## 🚀 Hands-on Projects
+
+### 1. Network Security Scanner
+A beginner Python project that scans network ports and identifies whether they are open or closed.
+
+### 2. Phishing Email Investigation
+A practical investigation project focused on identifying suspicious emails, analysing indicators of phishing and recognising potential threats.
+
+### 3. More Projects Coming Soon
+I'm continuously building and documenting practical cybersecurity projects as I learn.
+
+## 🎓 Background
+
+- Engineering Bachelor's Degree
+- Master's studies in International Business Management
+- Previous Software Engineering experience at Tech Mahindra
+
+## 📚 Current Learning Goals
+
+- Python for Cybersecurity
+- Networking Fundamentals
+- Linux Fundamentals
+- SOC Operations
+- SIEM Fundamentals
+- Incident Detection and Response
+
+## 🤝 Let's Connect
+
+- **LinkedIn:** https://www.linkedin.com/in/maheswari-boddu-a4349a209/
+- **GitHub:** https://github.com/mahiboddu
+
+I'm open to connecting with cybersecurity professionals, mentors and recruiters.
