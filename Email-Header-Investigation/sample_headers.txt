@@ -1,0 +1,11 @@
+From: Security Team <security@secure-bank.example>
+To: customer@example.com
+Subject: Urgent: Your account will be suspended
+Return-Path: <attacker@random-mail.example>
+Reply-To: <attacker@random-mail.example>
+Received: from unknown-mail.example (192.0.2.45)
+Authentication-Results: mx.example.com;
+    spf=fail;
+    dkim=none;
+    dmarc=fail
+Date: Fri, 19 Dec 2026 10:30:00 +0100

@@ -1,0 +1,15 @@
+EMAIL HEADER INVESTIGATION REPORT
+=============================================
+Sender: Security Team <security@secure-bank.example>
+Recipient: customer@example.com
+Subject: Urgent: Your account will be suspended
+Return Path: attacker@random-mail.example
+Reply To: attacker@random-mail.example
+IP Address: 192.0.2.45
+SPF: fail
+DKIM: none
+DMARC: fail
+
+[WARNING] SPF authentication failed.
+[WARNING] No DKIM signature was reported.
+[WARNING] DMARC authentication failed.
