@@ -1,0 +1,7 @@
+indicator,type,threat_level,category,description
+192.0.2.10,IP,HIGH,Brute Force,Repeated login attempts
+198.51.100.20,IP,MEDIUM,Scanning,Suspicious port scanning
+203.0.113.15,IP,HIGH,Malware,Known malicious activity in simulation
+safe-example.com,DOMAIN,LOW,Normal,Example benign domain
+malicious-example.invalid,DOMAIN,HIGH,Phishing,Simulated phishing domain
+fake-login.example,DOMAIN,MEDIUM,Phishing,Suspicious login domain
