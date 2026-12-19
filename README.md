@@ -41,4 +41,4 @@ Interested in opportunities in Cybersecurity Analysis, SOC Operations and Securi
 
 All projects are educational and use simulated data. They are not production-grade security tools.
 
-**GitHub:** [mahiboddu](https://github.com/mahiboddu)
+**Linkedin** (https://www.linkedin.com/in/maheswari-boddu-a4349a209/)
