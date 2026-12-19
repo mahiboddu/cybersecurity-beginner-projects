@@ -1,0 +1,10 @@
+2026-12-19 08:10:01 | src=192.168.1.10 | user=admin | event=FAILED_LOGIN
+2026-12-19 08:10:05 | src=192.168.1.10 | user=admin | event=FAILED_LOGIN
+2026-12-19 08:10:09 | src=192.168.1.10 | user=admin | event=FAILED_LOGIN
+2026-12-19 08:10:13 | src=192.168.1.10 | user=admin | event=FAILED_LOGIN
+2026-12-19 08:10:17 | src=192.168.1.10 | user=admin | event=FAILED_LOGIN
+2026-12-19 08:11:00 | src=192.168.1.10 | user=admin | event=SUCCESS_LOGIN
+2026-12-19 08:15:00 | src=192.168.1.20 | user=mahi | event=FAILED_LOGIN
+2026-12-19 08:16:00 | src=192.168.1.20 | user=mahi | event=SUCCESS_LOGIN
+2026-12-19 08:20:00 | src=192.168.1.30 | user=test | event=FAILED_LOGIN
+2026-12-19 08:21:00 | src=192.168.1.30 | user=test | event=FAILED_LOGIN

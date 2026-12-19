@@ -1,0 +1,5 @@
+SIEM INCIDENT REPORT
+==================================================
+IP: 192.168.1.10 | Failed: 5 | Successful: 1 | Severity: CRITICAL | Repeated failures followed by successful login
+IP: 192.168.1.20 | Failed: 1 | Successful: 1 | Severity: LOW | Low number of failed login attempts
+IP: 192.168.1.30 | Failed: 2 | Successful: 0 | Severity: LOW | Low number of failed login attempts
