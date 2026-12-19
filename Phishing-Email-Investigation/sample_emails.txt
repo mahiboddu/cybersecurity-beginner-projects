@@ -1,0 +1,14 @@
+EMAIL 1
+From: offers@shop-example.com
+Subject: Your weekly shopping newsletter
+Body: Here are this week's new products and offers. Visit our website when you have time.
+
+EMAIL 2
+From: security-alert@unknown-example.com
+Subject: Urgent: Your account will be suspended
+Body: Your account will be closed today. Verify your password immediately using this link: http://login-example.invalid/verify
+
+EMAIL 3
+From: payroll@fake-company-example.com
+Subject: Immediate salary payment confirmation required
+Body: Your salary payment is on hold. Send your password and personal details immediately to avoid losing your payment.

@@ -1,0 +1,45 @@
+PHISHING EMAIL INVESTIGATION REPORT
+========================================
+
+Investigating Email 1
+----------------------------------------
+Suspicious signs:
+- No suspicious keywords found
+
+URLs found:
+- No URLs found
+
+Risk score: 0
+Risk level: LOW
+Investigation complete.
+
+Investigating Email 2
+----------------------------------------
+Suspicious signs:
+- Found: urgent
+- Found: immediately
+- Found: suspended
+- Found: verify your password
+- Found: account will be closed
+
+URLs found:
+- http://login-example.invalid/verify
+
+Risk score: 5
+Risk level: HIGH
+Investigation complete.
+
+Investigating Email 3
+----------------------------------------
+Suspicious signs:
+- Found: immediately
+- Found: send your password
+- Found: personal details
+- Found: payment is on hold
+
+URLs found:
+- No URLs found
+
+Risk score: 4
+Risk level: HIGH
+Investigation complete.
