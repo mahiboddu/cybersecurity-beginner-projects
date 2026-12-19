@@ -1,0 +1,14 @@
+SOC INCIDENT INVESTIGATION REPORT
+=============================================
+Generated: 2026-12-19 18:05:05.256644
+
+Source IP: 192.168.1.10
+Failed attempts: 5
+Severity: HIGH
+Finding: Possible brute-force login activity
+---------------------------------------------
+Source IP: 192.168.1.10
+Failed attempts: 5
+Severity: CRITICAL
+Finding: Successful login from an IP with repeated failed login attempts
+---------------------------------------------
